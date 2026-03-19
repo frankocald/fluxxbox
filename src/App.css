@@ -1,0 +1,24 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.dashboard-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+}
+
+.game-art {
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  background-image: radial-gradient(circle at 50% 50%, #107c10 0%, transparent 70%);
+}

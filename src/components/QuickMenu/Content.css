@@ -1,0 +1,118 @@
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: var(--xbox-bg-dark);
+}
+
+.header h1 {
+  font-size: 24px;
+  margin: 0 0 20px 0;
+  font-weight: 600;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: var(--xbox-green);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.server-item, .channel-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: var(--xbox-text-white);
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 4px;
+}
+
+.server-item:hover, .channel-item:hover {
+  background-color: var(--xbox-bg-grey);
+}
+
+.server-icon {
+  width: 44px;
+  height: 44px;
+  background-color: var(--xbox-bg-grey);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 15px;
+  overflow: hidden;
+}
+
+.server-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.server-name, .channel-name {
+  flex: 1;
+  text-align: left;
+  font-size: 18px;
+}
+
+.chevron {
+  color: var(--xbox-text-grey);
+}
+
+.channel-icon {
+  margin-right: 15px;
+  color: var(--xbox-text-grey);
+}
+
+.footer-actions {
+  display: flex;
+  gap: 20px;
+  border-top: 1px solid var(--xbox-bg-grey);
+  padding-top: 20px;
+}
+
+.action-hint {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: var(--xbox-text-grey);
+}
+
+.button-a, .button-b {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 11px;
+  margin-right: 8px;
+  color: #000;
+}
+
+.button-a { background-color: var(--xbox-green); }
+.button-b { background-color: #e81123; }
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  color: var(--xbox-text-grey);
+}

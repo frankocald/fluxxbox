@@ -1,0 +1,30 @@
+:root {
+  --xbox-green: #107c10;
+  --xbox-green-focus: #159c15;
+  --xbox-bg-dark: #1a1a1a;
+  --xbox-bg-grey: #2a2a2a;
+  --xbox-text-white: #ffffff;
+  --xbox-text-grey: #a0a0a0;
+  --xbox-sidebar-width: 80px;
+  --xbox-guide-width: 420px;
+  --xbox-font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  color: var(--xbox-text-white);
+  font-family: var(--xbox-font-family);
+  overflow: hidden;
+  user-select: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.focus-visible:focus {
+  outline: 3px solid var(--xbox-green);
+  outline-offset: -3px;
+}

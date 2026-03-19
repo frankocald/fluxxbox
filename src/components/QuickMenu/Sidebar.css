@@ -1,0 +1,37 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--xbox-sidebar-width);
+  background-color: var(--xbox-bg-dark);
+  border-right: 1px solid var(--xbox-bg-grey);
+  padding: 20px 0;
+  gap: 15px;
+}
+
+.sidebar-button {
+  background: none;
+  border: none;
+  color: var(--xbox-text-grey);
+  padding: 12px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.sidebar-button:hover,
+.sidebar-button.active {
+  color: var(--xbox-text-white);
+  background-color: var(--xbox-bg-grey);
+}
+
+.sidebar-button.active .indicator {
+  position: absolute;
+  left: 0;
+  top: 15%;
+  bottom: 15%;
+  width: 4px;
+  background-color: var(--xbox-green);
+  border-radius: 0 4px 4px 0;
+}

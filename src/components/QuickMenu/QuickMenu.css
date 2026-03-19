@@ -1,0 +1,14 @@
+.quick-menu {
+  display: flex;
+  height: 100vh;
+  width: var(--xbox-guide-width);
+  background-color: var(--xbox-bg-dark);
+  color: var(--xbox-text-white);
+  box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+  overflow: hidden;
+}
+
+.quick-menu.hidden {
+  transform: translateX(-100%);
+}
